@@ -34,11 +34,32 @@ From my thesis, *Characterizing Cognitive and Neurocomputational Mechanisms Unde
 
 ## Featured projects
 
+**Health and public data**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Bed State Forecaster**](https://github.com/amirbnash-star/bed-state-forecaster) · [live demo](https://amirbnash-star.github.io/bed-state-forecaster/) | Forecasts hospital G&A bed occupancy 7–28 nights ahead, with and without operational actions such as escalation beds or a discharge push. Synthetic data. | TypeScript, Vite |
+| [**spikemap-uk**](https://github.com/amirbnash-star/spikemap-uk) | Glowing 3D spike maps of UK cities from ONS Census 2021 and Scotland's Census 2022, rendered to 9:16 video and an interactive viewer. | Python, three.js |
+| [**Dry Run**](https://github.com/amirbnash-star/dry-run) | Turns a real problem, such as running an A&E department through a winter surge, into a turn-based simulation you can rehearse. | HTML/JS, Claude artifacts |
+
+**Trustworthy AI and research tools**
+
 | Project | What it does | Stack |
 |---|---|---|
 | [**Trust Gate**](https://github.com/amirbnash-star/trust-gate) | Claude Code plugin that checks citations against PubMed, scores claims with a Bayesian model, and sends back answers that cite papers that don't exist. | TypeScript, PubMed API |
-| [**Financehub**](https://github.com/amirbnash-star/Financehub) | Personal portfolio strategist: builds, maintains and rebalances a portfolio from documented rules. It never trades. | Python |
-| [**Dry Run**](https://github.com/amirbnash-star/dry-run) | Turns a real problem, such as running an A&E department through a winter surge, into a turn-based simulation you can rehearse. | HTML/JS, Claude artifacts |
+| [**Trust Ledger**](https://github.com/amirbnash-star/trust-ledger) | Scores how far you can trust an AI-researched answer, claim by claim, with a tamper-evident hash-chain audit log. | Next.js, Prisma |
+| [**StudyBuddy AI**](https://github.com/amirbnash-star/studybuddy-ai) | AI avatar study partner for PhD students: voice, long-term memory, RAG over your papers, and mock viva practice. | Next.js, Claude, Turborepo |
+| [**Voice Translator**](https://github.com/amirbnash-star/voice-translator) · [live demo](https://amirbnash-star.github.io/voice-translator/) | Live two-way voice interpreter in the browser. | Vanilla JS, Gemini |
+
+**Quantitative finance and personal tools**
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Algo Signal Lab**](https://github.com/amirbnash-star/algo-signal-lab) | Intraday mean-reversion research: VIX + random-forest regime filter and a vectorised backtester. | Python, scikit-learn, Flask |
+| [**gbpusd-signal**](https://github.com/amirbnash-star/gbpusd-signal) | GBPUSD signal tool with risk sizing, a backtest that honestly reports no proven edge, and a Telegram bot. | Python |
+| [**Financehub**](https://github.com/amirbnash-star/Financehub) | Personal portfolio strategist that builds and rebalances from documented rules. It never trades. | Python |
+| [**Pocket Ledger**](https://github.com/amirbnash-star/pocket-ledger) | Phone-first personal finance app. | JavaScript |
+| [**Telegram Weekly Planner**](https://github.com/amirbnash-star/telegram-weekly-planner) | Telegram bot that builds a weekly schedule from your tasks. | Python |
 
 ## Toolbox
 
