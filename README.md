@@ -76,6 +76,10 @@ From my thesis, *Characterizing Cognitive and Neurocomputational Mechanisms Unde
 
 Also: Seaborn, Matplotlib, ggplot2, SPSS, HPC clusters.
 
+## How I work
+
+I build with AI coding assistants such as Claude Code, and I design, review and test everything I publish.
+
 ---
 
 <sub>Views and code here are my own and do not represent UKHSA.</sub>
